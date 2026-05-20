@@ -1,0 +1,10 @@
+C:\Users\Tripsize\Desktop\prog\KnightMovesApp\bin\Debug\KnightMovesApp.exe.config
+C:\Users\Tripsize\Desktop\prog\KnightMovesApp\bin\Debug\KnightMovesApp.exe
+C:\Users\Tripsize\Desktop\prog\KnightMovesApp\bin\Debug\KnightMovesApp.pdb
+C:\Users\Tripsize\Desktop\prog\KnightMovesApp\obj\Debug\KnightMovesApp.csproj.AssemblyReference.cache
+C:\Users\Tripsize\Desktop\prog\KnightMovesApp\obj\Debug\KnightMovesApp.Properties.Resources.resources
+C:\Users\Tripsize\Desktop\prog\KnightMovesApp\obj\Debug\KnightMovesApp.csproj.GenerateResource.cache
+C:\Users\Tripsize\Desktop\prog\KnightMovesApp\obj\Debug\KnightMovesApp.csproj.CoreCompileInputs.cache
+C:\Users\Tripsize\Desktop\prog\KnightMovesApp\obj\Debug\KnightMovesApp.exe
+C:\Users\Tripsize\Desktop\prog\KnightMovesApp\obj\Debug\KnightMovesApp.pdb
+C:\Users\Tripsize\Desktop\prog\KnightMovesApp\obj\Debug\KnightMovesApp.Form1.resources
